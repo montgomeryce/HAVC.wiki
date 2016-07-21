@@ -7,6 +7,6 @@ Application requires a service to provide data as json.
 
 To run:
 
-npm -i 
+npm i 
 
 npm start
